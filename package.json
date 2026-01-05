@@ -1,0 +1,16 @@
+{
+  "name": "mifx-assigment-qa",
+  "version": "1.0.0",
+  "description": "Assignment for Senior Specialist QA MIFX",
+  "main": "index.js",
+  "scripts": {},
+  "author": "mokhamad aulia",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  }
+}

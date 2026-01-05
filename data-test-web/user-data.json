@@ -1,0 +1,27 @@
+{
+    "validUser": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "invalidUsername": {
+        "username": "standard",
+        "password": "secret_sauce"
+    },
+    "invalidPassword": {
+        "username": "standard_user",
+        "password": "secret"
+    },
+    "lockedUser": {
+        "username": "locked_out_user",
+        "password": "secret_sauce"
+    },
+    "firstName": {
+        "first_name": "Testing"
+    },
+    "lastName": {
+        "last_name": "QA Engineer"
+    },
+    "postalCode": {
+        "postal_code": "12345"
+    }
+}
