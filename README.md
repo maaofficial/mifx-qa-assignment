@@ -11,16 +11,16 @@
 ## How to Run
 
 Install dependencies:
-npm install
+`npm install`
 
 Install Playwright browsers:
-npx playwright install
+`npx playwright install`
 
 Run all tests:
-npx playwright test
+`npx playwright test`
 
 Run UI tests only:
-npx playwright test --project=ui-test
+`npx playwright test --project=ui-test`
 
 Run API tests only:
-npx playwright test --project=api-test
+`npx playwright test --project=api-test`
